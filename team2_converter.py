@@ -1,4 +1,10 @@
-def km_to_miles(km): return km * 0.621371
-def miles_to_km(miles): return miles / 0.621371
-def celsius_to_fahrenheit(c): return (c * 9/5) + 32
-def fahrenheit_to_celsius(f): return (f - 32) * 5/9
+def fahrenheit_to_celsius(f):
+     
+    return (f - 32) * 5/9
+if __name__ == "__main__":
+    
+    fahrenheit = 25.5
+
+    celsius = fahrenheit_to_celsius(fahrenheit)
+
+    print(f"{fahrenheit}°F = {celsius:.2f}°C") 
