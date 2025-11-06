@@ -1,3 +1,2 @@
-def reverse_string(s): return s[::-1]
-def count_vowels(s): return sum(1 for c in s.lower() if c in 'aeiou')
-def is_palindrome(s): return s.lower() == s[::-1].lower()
+def is_prime(n):
+    return n > 1 and all(n % i for i in range(2, int(n**0.5) + 1))
