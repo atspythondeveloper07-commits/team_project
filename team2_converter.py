@@ -1,4 +1,9 @@
-def km_to_miles(km): return km * 0.621371
+""" def km_to_miles(km): return km * 0.621371
 def miles_to_km(miles): return miles / 0.621371
 def celsius_to_fahrenheit(c): return (c * 9/5) + 32
-def fahrenheit_to_celsius(f): return (f - 32) * 5/9
+def fahrenheit_to_celsius(f): return (f - 32) * 5/9"""
+def hours_to_seconds(h): return h*60
+
+import team2_converter as conv
+
+print("2 hours =" ,conv.hours_to_seconds(2),"seconds")
