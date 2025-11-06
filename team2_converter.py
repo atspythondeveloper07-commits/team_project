@@ -1,4 +1,9 @@
-def km_to_miles(km): return km * 0.621371
-def miles_to_km(miles): return miles / 0.621371
-def celsius_to_fahrenheit(c): return (c * 9/5) + 32
-def fahrenheit_to_celsius(f): return (f - 32) * 5/9
+# Function to convert Celsius to Fahrenheit
+def celsius_to_fahrenheit(celsius):
+    fahrenheit = (celsius * 9/5) + 32
+    return fahrenheit
+
+# Main program
+celsius = float(input("Enter temperature in Celsius: "))
+fahrenheit = celsius_to_fahrenheit(celsius)
+print(f"{celsius}°C is equal to {fahrenheit}°F")
